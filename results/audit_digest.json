@@ -1,0 +1,435 @@
+{
+  "status": "model_task_sequence_verified",
+  "full_task_verified": true,
+  "scope": "First handle grasp and mouth opening; teddy grasp, transport, insertion, release and withdrawal; second handle contact grasp, 25 mm lift test and final hold.",
+  "trajectory": {
+    "trajectory_sha256": "019768501f00c3d2eef5013ed95a51af489e6cca2990f4c18785198db2dd2493",
+    "records": 2155,
+    "time_range_s": [
+      0.0,
+      85.855
+    ]
+  },
+  "video": {
+    "status": "written",
+    "path": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/final_valid_branch_20261129/simulation.mp4",
+    "sha256": "7ab8f5f3eb47a546453e2794e8f36e7f29dbf65ced11132fcdeb18c6c5b6d567",
+    "frames": 2155,
+    "fps": 25,
+    "interpolation": false,
+    "method": "Decode each selected original frame range; reset presentation timestamps to 25 fps; concatenate. H.264 re-encoding changes compression only.",
+    "timing_note": "Frame order follows saved simulation time. A checkpoint boundary can have a shorter simulation interval; video is an explicit constant-25-fps record, without time interpolation."
+  },
+  "all_step_J": {
+    "columns": [
+      "simulation_time_s",
+      "minimum_tetrahedron_determinant_J"
+    ],
+    "selection_rule": "For each non-final run retain time <= next branch checkpoint time; retain all final run trace samples. The resumed trace starts one step after the checkpoint, unlike its trajectory, which includes a checkpoint frame.",
+    "interpolation": false,
+    "coverage_warnings": [],
+    "step_dt_s": 0.0025,
+    "nonuniform_intervals": [],
+    "status": "written",
+    "path": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/final_valid_branch_20261129/all_step_teddy_minimum_J.npy",
+    "sha256": "adc88c3c25f78a9eab3f1283fe61cd1c0a40022dc8dd67892469cfabacc412f1",
+    "samples": 34342,
+    "time_range_s": [
+      0.0025,
+      85.855
+    ],
+    "minimum_J": 0.4910908341407776,
+    "minimum_J_time_s": 59.230000000000004,
+    "nonpositive_J_samples": 0,
+    "full_step_coverage_verified": true,
+    "initial_state_note": "The initial state is not a stepped sample; the trace begins after the first simulated timestep."
+  },
+  "checkpoint_continuity": {
+    "checks": [
+      {
+        "from_run": "run16",
+        "to_run": "run26",
+        "checkpoint_time_s": 10.14,
+        "exact_source_frame_found": false,
+        "nearest_source_frame_time_s": 10.120000000000001,
+        "checkpoint_cpu_comparison": {
+          "method": "Load original plain CPU checkpoint tensor payload; compare source checkpoint rigidqpos, handlinkposes, FEMnodes/surface mappings and coupling arrays with resumed first frame. No simulator/GPU replay.",
+          "checkpoint_path": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/run16/checkpoints/02_open_bag",
+          "source_saved_step": 4056,
+          "maximum_abs_difference": {
+            "qpos": 0.0,
+            "bag": 0.0,
+            "bear_nodes": 0.0,
+            "bear_surface": 0.0,
+            "ipc_transforms": 0.0,
+            "rigid_target_transforms": 0.0,
+            "hand_pose": 0.0
+          },
+          "all_tested_arrays_exactly_equal": true
+        }
+      },
+      {
+        "from_run": "run26",
+        "to_run": "run27",
+        "checkpoint_time_s": 20.14,
+        "exact_source_frame_found": true,
+        "nearest_source_frame_time_s": 20.14,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "hand_pose": 0.0,
+          "bag": 0.0,
+          "bear": 0.0,
+          "bear_nodes": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "primary_physical_arrays_exactly_equal": true
+      },
+      {
+        "from_run": "run27",
+        "to_run": "run28",
+        "checkpoint_time_s": 28.44,
+        "exact_source_frame_found": true,
+        "nearest_source_frame_time_s": 28.44,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "hand_pose": 0.0,
+          "bag": 0.0,
+          "bear": 0.0,
+          "bear_nodes": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "primary_physical_arrays_exactly_equal": true
+      },
+      {
+        "from_run": "run28",
+        "to_run": "run29",
+        "checkpoint_time_s": 33.54,
+        "exact_source_frame_found": true,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "hand_pose": 0.0,
+          "bag": 0.0,
+          "bear": 0.0,
+          "bear_nodes": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "primary_physical_arrays_exactly_equal": true
+      },
+      {
+        "from_run": "run29",
+        "to_run": "run30",
+        "checkpoint_time_s": 49.8525,
+        "exact_source_frame_found": true,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "hand_pose": 0.0,
+          "bag": 0.0,
+          "bear": 0.0,
+          "bear_nodes": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "primary_physical_arrays_exactly_equal": true
+      },
+      {
+        "from_run": "run30",
+        "to_run": "run31",
+        "checkpoint_time_s": 58.1525,
+        "exact_source_frame_found": false,
+        "checkpoint_cpu_comparison": {
+          "method": "CPU checkpoint payload comparison; no dynamics replay",
+          "checkpoint": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/run30/checkpoints/04b_inside_before_release",
+          "checkpoint_payload_sha256": "e32922b413a0a5a1f186f335fca635a43dc59be1262e258047bb49dedca12d10",
+          "maximum_abs_difference": {
+            "qpos": 0.0,
+            "bag": 0.0,
+            "bear_nodes": 0.0,
+            "bear": 0.0,
+            "hand_pose": 0.0,
+            "ipc_transforms": 0.0,
+            "rigid_target_transforms": 0.0
+          },
+          "all_tested_arrays_exactly_equal": true
+        }
+      },
+      {
+        "from_run": "run31",
+        "to_run": "run33",
+        "checkpoint_time_s": 60.8525,
+        "exact_source_frame_found": true,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "hand_pose": 0.0,
+          "bag": 0.0,
+          "bear": 0.0,
+          "bear_nodes": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "primary_physical_arrays_exactly_equal": true
+      },
+      {
+        "from_run": "run33",
+        "to_run": "run34",
+        "checkpoint_time_s": 63.8525,
+        "exact_source_frame_found": true,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "hand_pose": 0.0,
+          "bag": 0.0,
+          "bear": 0.0,
+          "bear_nodes": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "primary_physical_arrays_exactly_equal": true
+      }
+    ],
+    "all_boundaries_verified": true
+  },
+  "validated_prefix": {
+    "path": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/continuation_through_drop/audit_digest.json",
+    "sha256": "602d51af4ffcfd13a46173b622b3c462565ea881f0c6535e98d1275eaebc8eb1",
+    "through_simulation_time_s": 60.8525,
+    "audits_reused_without_recomputation": true
+  },
+  "new_segments": [
+    {
+      "run": "run33",
+      "selected_new_time_range_s": [
+        60.8525,
+        63.84
+      ],
+      "source_trajectory_sha256": "07872d08f3058e2d5fd245543b3a26214a5343fe744055bfe79016e9d2d805a8",
+      "maximum_q_limit_excess": 0.0,
+      "joint_limits_pass": true,
+      "all_actuator_efforts_in_declared_bounds": true,
+      "interarm_maximum_saved_contacts": 0,
+      "table_minimum_collision_vertex_clearance_m": 0.00996750545346925,
+      "first_handle": {
+        "all_selected_samples_geometrically_valid": true,
+        "minimum_enclosed_samples": 18,
+        "maximum_patch_to_pad_center_m": 0.0037853535427893607
+      },
+      "surface": {
+        "checked_collision_frames": 20,
+        "bear_bag_strict_crossing_pairs": 0,
+        "bag_self_strict_crossing_pairs": 0,
+        "maximum_cloth_edge_stretch": 1.0670903660357496,
+        "maximum_bag_table_penetration_m": 0.0,
+        "maximum_bear_table_penetration_m": 0.0
+      },
+      "full_audit_source_files": {
+        "grasps_audit.json": "3c9bafc7d2a50fa2f20fde91875134a33a9323d91f79c13bfd224fd5d2ae736e",
+        "mechanics_audit.json": "10e7be2a77a116c6a248ad988d4dbd4c19846224c507afd3ef2d1776a718c45f",
+        "surface_audit.json": "5fba952a048e449188b7328bea022196910d3122f07b1b2eaee3a6993613daf2"
+      }
+    },
+    {
+      "run": "run34",
+      "selected_new_time_range_s": [
+        63.8525,
+        85.855
+      ],
+      "source_trajectory_sha256": "00ac436d30d0a69b9379f96d3b95949c4fba22f2c912d7fe57b732229334ccfe",
+      "maximum_q_limit_excess": 0.0,
+      "joint_limits_pass": true,
+      "all_actuator_efforts_in_declared_bounds": true,
+      "interarm_maximum_saved_contacts": 0,
+      "table_minimum_collision_vertex_clearance_m": 0.00996750545346925,
+      "first_handle": {
+        "all_selected_samples_geometrically_valid": true,
+        "minimum_enclosed_samples": 18,
+        "maximum_patch_to_pad_center_m": 0.0038036028600151837
+      },
+      "surface": {
+        "checked_collision_frames": 36,
+        "bear_bag_strict_crossing_pairs": 0,
+        "bag_self_strict_crossing_pairs": 0,
+        "maximum_cloth_edge_stretch": 1.0613279576048347,
+        "maximum_bag_table_penetration_m": 0.0,
+        "maximum_bear_table_penetration_m": 0.0
+      },
+      "full_audit_source_files": {
+        "grasps_audit.json": "3051214681a34b65a06c0719ac6bcb6ed0d5cf660ae2aee65a15ad2c22acb5a3",
+        "mechanics_audit.json": "a3ee86f70a5808f5719615e3cb656e20d5ef7ada9c09d527bffbfaf356a4df79",
+        "surface_audit.json": "060695833a82917ed8bbece0b9c7efb38bb4dbe71a1fb5de62ecb5cf1f16f70c"
+      }
+    }
+  ],
+  "final_surface": {
+    "initial_projected_mouth_area_m2": 0.02799090303508428,
+    "maximum_projected_mouth_area_m2": 0.02940227686099353,
+    "maximum_inscribed_circle_diameter_lower_bound_m": 0.1256037963687889,
+    "maximum_cloth_edge_stretch": 1.0613279576048347,
+    "maximum_bag_table_penetration_m": 0.0,
+    "maximum_bear_table_penetration_m": 0.0,
+    "sampled_bear_bag_strict_crossing_pairs": 0,
+    "sampled_bag_self_crossing_pairs": 0,
+    "inward_mouth_vertex_crossing_candidates": 0,
+    "final_bear_surface_contained": true,
+    "final_containment": {
+      "frame": 551,
+      "time_s": 85.855,
+      "valid": true,
+      "all_original_surface_vertices_checked": true,
+      "all_bear_triangle_centroids_checked": true,
+      "points_checked": 2862,
+      "inside_fraction": 1.0,
+      "outside_points": 0,
+      "minimum_abs_winding": 0.9999999999999997,
+      "maximum_abs_winding": 1.0000000000000007,
+      "reason": null
+    },
+    "sampled_collision_frames": 36,
+    "unexamined_collision_frames": 516,
+    "final_containment_sampled_interval_s": 0.5349999999999966,
+    "contained_for_last_half_second_at_sampled_frames": true
+  },
+  "limitations": [
+    "Material parameters are uncalibrated reconstruction hypotheses, not measured original properties.",
+    "Collision and rigid geometry checks are sampled, not a continuous collision certificate.",
+    "A rendered or controller-finished phase is not proof of full task success.",
+    "Proxy spring forces are coupled resultants, not individually resolved friction-cone contacts."
+  ],
+  "verification_scope": "All requested stages completed in the reconstructed physical simulation, supported by actual state records and sampled checks. This is not identification of the unknown original parameters or a continuous all-contact certificate.",
+  "completion_conditions": {
+    "checkpoint_boundaries_exact": true,
+    "all_step_teddy_J_full_coverage": true,
+    "all_step_teddy_J_positive": true,
+    "first_handle_retained_in_final_segment": true,
+    "second_handle_retention": true,
+    "second_handle_test_lift_at_least_15mm": true,
+    "second_handle_last_half_second_retained": true,
+    "teddy_all_surface_vertices_and_triangle_centers_inside": true,
+    "teddy_last_half_second_inside": true,
+    "terminal_joint_limits": true,
+    "terminal_actuator_bounds": true,
+    "terminal_table_clearance": true,
+    "terminal_interarm_contacts_zero": true,
+    "terminal_sampled_bear_bag_crossings_zero": true,
+    "terminal_sampled_bag_self_crossings_zero": true,
+    "run33_first_handle_retained": true,
+    "run33_joint_limits": true,
+    "run33_actuator_bounds": true,
+    "run33_sampled_surface_crossings_zero": true,
+    "run34_first_handle_retained": true,
+    "run34_joint_limits": true,
+    "run34_actuator_bounds": true,
+    "run34_sampled_surface_crossings_zero": true
+  },
+  "terminal_run_audit": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/run34/audit_digest.json",
+  "final_second_handle": {
+    "status": "pass_sampled_geometric_retention",
+    "evaluated_since_time": 84.36,
+    "first_invalid_sample_time": null,
+    "first_three_consecutive_invalid_samples_time": null,
+    "final_patch_to_pad_center_m": 0.0008475785817067226,
+    "final_enclosed_sample_count": 17,
+    "final_pad_gap_m": 0.002542757297734825,
+    "final_normals_opposition_cosine": 0.9999956032784258,
+    "final_geometric_enclosure": true,
+    "per_phase": {
+      "resumed_withdraw_after_measured_drop": {
+        "max_patch_distance_m": 0.32065850951619373,
+        "min_enclosed_count": 0,
+        "min_pad_gap_m": 0.07899991890897945,
+        "geometric_valid_fraction": 0.0
+      },
+      "second_handle_outer_route_0": {
+        "max_patch_distance_m": 0.3873205464607939,
+        "min_enclosed_count": 0,
+        "min_pad_gap_m": 0.07899997241430455,
+        "geometric_valid_fraction": 0.0
+      },
+      "second_handle_joint_route_1": {
+        "max_patch_distance_m": 0.38634268148689105,
+        "min_enclosed_count": 0,
+        "min_pad_gap_m": 0.07899966418717358,
+        "geometric_valid_fraction": 0.0
+      },
+      "prepare_second_handle": {
+        "max_patch_distance_m": 0.11336820051877622,
+        "min_enclosed_count": 0,
+        "min_pad_gap_m": 0.07899983735538962,
+        "geometric_valid_fraction": 0.0
+      },
+      "approach_second_handle": {
+        "max_patch_distance_m": 0.1129044551822894,
+        "min_enclosed_count": 0,
+        "min_pad_gap_m": 0.07899988546795522,
+        "geometric_valid_fraction": 0.0
+      },
+      "lower_to_second_handle": {
+        "max_patch_distance_m": 0.04107511425982938,
+        "min_enclosed_count": 0,
+        "min_pad_gap_m": 0.07899993366918133,
+        "geometric_valid_fraction": 0.48
+      },
+      "pinch_second_handle": {
+        "max_patch_distance_m": 0.0015419623239063354,
+        "min_enclosed_count": 17,
+        "min_pad_gap_m": 0.002540112156588433,
+        "geometric_valid_fraction": 1.0
+      },
+      "verify_second_handle": {
+        "max_patch_distance_m": 0.0008472614283545143,
+        "min_enclosed_count": 17,
+        "min_pad_gap_m": 0.002542718720167068,
+        "geometric_valid_fraction": 1.0
+      },
+      "final_hold": {
+        "max_patch_distance_m": 0.0008475785817067226,
+        "min_enclosed_count": 17,
+        "min_pad_gap_m": 0.0025427484663923965,
+        "geometric_valid_fraction": 1.0
+      }
+    }
+  },
+  "final_second_handle_dynamic_evidence": {
+    "selected_material_vertex_indices": [
+      2067,
+      2068,
+      2069,
+      2070,
+      2071,
+      2072,
+      2073,
+      2074,
+      2075
+    ],
+    "patch_lift_during_lift_test_m": [
+      0.0007733777165412903,
+      0.0004133284091949463,
+      0.02530515193939209
+    ],
+    "final_patch_center_world_m": [
+      -0.12393130362033844,
+      0.12530358135700226,
+      0.861344039440155
+    ],
+    "final_jaw_aperture_m": 0.0023248400539159775,
+    "final_proxy_normal_resultants_per_jaw_N": [
+      3.998554229736328,
+      4.000396251678467
+    ],
+    "last_half_second_minimum_proxy_normal_resultants_N": [
+      3.9974727630615234,
+      3.9996888637542725
+    ],
+    "last_half_second_patch_center_net_displacement_m": 8.31165607451112e-07,
+    "last_half_second_patch_geometrically_held_all_samples": true,
+    "force_interpretation": "Coupled proxy spring resultants; not isolated pressure/contact-force measurements."
+  },
+  "first_handle_retention_history": {
+    "prefix_start_verified_s": 3.08,
+    "prefix_through_alignment_report": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/continuation_through_alignment/audit_digest.json",
+    "corrected_release_prefix_report": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/continuation_through_drop/audit_digest.json",
+    "new_segments_retained": true
+  },
+  "material_identity_verified": false,
+  "unknown_original_parameters_recovered": false
+}

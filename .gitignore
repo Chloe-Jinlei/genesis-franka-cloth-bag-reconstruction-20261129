@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+code/results/
+release_assets/
+upload_metadata/

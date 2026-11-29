@@ -1,0 +1,15 @@
+{
+  "engine_directory": "/home/chloe/Desktop/genesis-local/genesis-world",
+  "engine_git_revision": "ffd119c30118ebb9745fc009349efb2112a8cb76",
+  "files_sha256": {
+    "genesis/engine/couplers/ipc_coupler/coupler.py": "e663fd3f076c6efdadac32b7c8c8911277fe3ec41081db23a3f8c86c5ca661a3",
+    "genesis/engine/couplers/ipc_coupler/utils.py": "30c91008a1d7868583892d96b366f4d23c554f3f0cbb1741f09e9864dd3b46b5",
+    "genesis/engine/solvers/rigid/collider/collider.py": "4cec12a2d1298fd2e8d77fb2cb2cb7eb2fe873b2b21f9214d77894a77fed4a21"
+  },
+  "source_input_scope": [
+    "four user-provided initial PNGs",
+    "only teddy_bag_flat_start/assets from the supplied GitHub repository",
+    "local Genesis engine source and official libuipc source"
+  ],
+  "historical_user_simulations_read": false
+}

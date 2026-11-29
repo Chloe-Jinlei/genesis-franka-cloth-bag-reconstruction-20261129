@@ -1,0 +1,36 @@
+Genesis 双臂布袋装熊实验 — 续跑说明
+2026-11-29
+
+当前结论：已完成完整动作序列。
+
+推荐检查点：results/run34/checkpoints/final_state
+最后试验检查点：results/run34/checkpoints/final_state
+有效视频及轨迹：results/final_valid_branch_20261129/
+
+本机环境
+项目原目录：/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128
+其中.venv已保留，launch.sh使用该环境和本地Genesis。
+Python3.12.14，Genesis1.4.3，pyuipc0.0.30，PyTorch2.11.0+cu128，RTX5070 Laptop GPU。
+Genesis位置：/home/chloe/Desktop/genesis-local/genesis-world；版本ffd119c30118ebb9745fc009349efb2112a8cb76。
+
+如何恢复
+检查点保存刚体/FEM状态、原生IPC工作区、接触/控制状态、仿真时间、随机数状态、控制阶段及动作进度。
+已有实际GPU跨检查点续跑，恢复重复性记录见results/run14/checkpoints/02_open_bag_resume_check/resume_validation.json。
+恢复须保留同版本物理引擎、材料、拓扑和时间步；恢复后不要调用scene.reset。
+控制阶段恢复不会自动跳回Python中断行。应按实际状态选择阶段，查看controller_state.json里的stage和motion_progress，并指定剩余目标，不能盲目重复已完成的动作。
+
+从已完成撤手状态重跑最后抓取的确切入口（仅在需要新试验时执行）：
+./launch.sh --resume results/run33/checkpoints/final_state --resume-phase second --second-handle-plan results/run33/second_handle_executable_plan.json --second-handle-force 4 --stop-after full --record-every 16 --output results/new_second_handle_attempt --deadline-utc YYYY-MM-DDTHH:MM:SSZ
+把截止时间替换为新获准的UTC时间，使用不存在的输出目录。该计划绑定run33真实袋形，不能用于其他已经变形的状态。
+
+其他阶段入口
+initial、open、teddy、insert、align、place、drop、withdraw、second。
+drop从放手前状态执行平滑张指；withdraw需要已完成释放和明确的末端目标；second要求熊已全在袋内。
+当前控制器默认截止时间已过时后会主动停止，继续试验必须显式提供新的--deadline-utc。
+launch_detached.py可启动有明确截止时间的独立进程，让后续“继续”等消息不打断仿真；PID和完整参数保存在launcher.json，终段控制器会保存检查点。
+
+迁移与归档
+genesis_engine_source.tar.gz含引擎及内置资产；requirements.lock.txt、environment_info.json记录依赖。
+.venv保留在原机但不放入归档。迁移需重建同版本环境，调整可编辑安装路径、assets路径和原生工作区路径；不保证跨pyuipc版本直接恢复。
+所有成功/失败尝试和中断输出均保存。run32只有中断前部分数据，勿作为完整末态恢复；使用run31或run33有效检查点。
+归档文件的SHA256和逐文件清单提供完整性依据；完整性通过不等于某个失败试验在物理上成功。

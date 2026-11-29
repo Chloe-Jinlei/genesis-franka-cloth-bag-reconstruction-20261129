@@ -1,0 +1,146 @@
+{
+  "checks": [
+    {
+      "from_run": "run16",
+      "to_run": "run26",
+      "checkpoint_time_s": 10.14,
+      "exact_source_frame_found": false,
+      "nearest_source_frame_time_s": 10.120000000000001,
+      "checkpoint_cpu_comparison": {
+        "method": "Load original plain CPU checkpoint tensor payload; compare source checkpoint rigidqpos, handlinkposes, FEMnodes/surface mappings and coupling arrays with resumed first frame. No simulator/GPU replay.",
+        "checkpoint_path": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/run16/checkpoints/02_open_bag",
+        "source_saved_step": 4056,
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "bag": 0.0,
+          "bear_nodes": 0.0,
+          "bear_surface": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0,
+          "hand_pose": 0.0
+        },
+        "all_tested_arrays_exactly_equal": true
+      }
+    },
+    {
+      "from_run": "run26",
+      "to_run": "run27",
+      "checkpoint_time_s": 20.14,
+      "exact_source_frame_found": true,
+      "nearest_source_frame_time_s": 20.14,
+      "maximum_abs_difference": {
+        "qpos": 0.0,
+        "hand_pose": 0.0,
+        "bag": 0.0,
+        "bear": 0.0,
+        "bear_nodes": 0.0,
+        "ipc_transforms": 0.0,
+        "rigid_target_transforms": 0.0
+      },
+      "primary_physical_arrays_exactly_equal": true
+    },
+    {
+      "from_run": "run27",
+      "to_run": "run28",
+      "checkpoint_time_s": 28.44,
+      "exact_source_frame_found": true,
+      "nearest_source_frame_time_s": 28.44,
+      "maximum_abs_difference": {
+        "qpos": 0.0,
+        "hand_pose": 0.0,
+        "bag": 0.0,
+        "bear": 0.0,
+        "bear_nodes": 0.0,
+        "ipc_transforms": 0.0,
+        "rigid_target_transforms": 0.0
+      },
+      "primary_physical_arrays_exactly_equal": true
+    },
+    {
+      "from_run": "run28",
+      "to_run": "run29",
+      "checkpoint_time_s": 33.54,
+      "exact_source_frame_found": true,
+      "maximum_abs_difference": {
+        "qpos": 0.0,
+        "hand_pose": 0.0,
+        "bag": 0.0,
+        "bear": 0.0,
+        "bear_nodes": 0.0,
+        "ipc_transforms": 0.0,
+        "rigid_target_transforms": 0.0
+      },
+      "primary_physical_arrays_exactly_equal": true
+    },
+    {
+      "from_run": "run29",
+      "to_run": "run30",
+      "checkpoint_time_s": 49.8525,
+      "exact_source_frame_found": true,
+      "maximum_abs_difference": {
+        "qpos": 0.0,
+        "hand_pose": 0.0,
+        "bag": 0.0,
+        "bear": 0.0,
+        "bear_nodes": 0.0,
+        "ipc_transforms": 0.0,
+        "rigid_target_transforms": 0.0
+      },
+      "primary_physical_arrays_exactly_equal": true
+    },
+    {
+      "from_run": "run30",
+      "to_run": "run31",
+      "checkpoint_time_s": 58.1525,
+      "exact_source_frame_found": false,
+      "checkpoint_cpu_comparison": {
+        "method": "CPU checkpoint payload comparison; no dynamics replay",
+        "checkpoint": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/results/run30/checkpoints/04b_inside_before_release",
+        "checkpoint_payload_sha256": "e32922b413a0a5a1f186f335fca635a43dc59be1262e258047bb49dedca12d10",
+        "maximum_abs_difference": {
+          "qpos": 0.0,
+          "bag": 0.0,
+          "bear_nodes": 0.0,
+          "bear": 0.0,
+          "hand_pose": 0.0,
+          "ipc_transforms": 0.0,
+          "rigid_target_transforms": 0.0
+        },
+        "all_tested_arrays_exactly_equal": true
+      }
+    },
+    {
+      "from_run": "run31",
+      "to_run": "run33",
+      "checkpoint_time_s": 60.8525,
+      "exact_source_frame_found": true,
+      "maximum_abs_difference": {
+        "qpos": 0.0,
+        "hand_pose": 0.0,
+        "bag": 0.0,
+        "bear": 0.0,
+        "bear_nodes": 0.0,
+        "ipc_transforms": 0.0,
+        "rigid_target_transforms": 0.0
+      },
+      "primary_physical_arrays_exactly_equal": true
+    },
+    {
+      "from_run": "run33",
+      "to_run": "run34",
+      "checkpoint_time_s": 63.8525,
+      "exact_source_frame_found": true,
+      "maximum_abs_difference": {
+        "qpos": 0.0,
+        "hand_pose": 0.0,
+        "bag": 0.0,
+        "bear": 0.0,
+        "bear_nodes": 0.0,
+        "ipc_transforms": 0.0,
+        "rigid_target_transforms": 0.0
+      },
+      "primary_physical_arrays_exactly_equal": true
+    }
+  ],
+  "all_boundaries_verified": true
+}

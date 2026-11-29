@@ -1,0 +1,22 @@
+{
+  "initial_01_perspective.png": {
+    "bytes": 114670,
+    "sha256": "2405d72012b1baca6852625710793c55cecc252136843556553888f81afc458a",
+    "identical_to_user_original": true
+  },
+  "initial_02_top.png": {
+    "bytes": 278130,
+    "sha256": "35c5b34d3fa22123c16668afe69e00a5ba1b4a2332ce7ea184fbcc642eb1ea45",
+    "identical_to_user_original": true
+  },
+  "initial_03_side.png": {
+    "bytes": 175902,
+    "sha256": "ac43161e00365d824dedfaee1a53701ad46d9a845ed336c54a511f204be05409",
+    "identical_to_user_original": true
+  },
+  "initial_04_back.png": {
+    "bytes": 114089,
+    "sha256": "08cf3a20cc9fed6adc9a02d442faef8ce26c68908f2c46393f2e0139b9236340",
+    "identical_to_user_original": true
+  }
+}

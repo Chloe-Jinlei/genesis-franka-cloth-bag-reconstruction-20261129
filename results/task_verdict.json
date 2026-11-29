@@ -1,0 +1,67 @@
+{
+  "status": "model_task_sequence_verified",
+  "full_task_verified": true,
+  "verification_scope": "All requested stages completed in the reconstructed physical simulation, supported by actual state records and sampled checks. This is not identification of the unknown original parameters or a continuous all-contact certificate.",
+  "completion_conditions": {
+    "checkpoint_boundaries_exact": true,
+    "all_step_teddy_J_full_coverage": true,
+    "all_step_teddy_J_positive": true,
+    "first_handle_retained_in_final_segment": true,
+    "second_handle_retention": true,
+    "second_handle_test_lift_at_least_15mm": true,
+    "second_handle_last_half_second_retained": true,
+    "teddy_all_surface_vertices_and_triangle_centers_inside": true,
+    "teddy_last_half_second_inside": true,
+    "terminal_joint_limits": true,
+    "terminal_actuator_bounds": true,
+    "terminal_table_clearance": true,
+    "terminal_interarm_contacts_zero": true,
+    "terminal_sampled_bear_bag_crossings_zero": true,
+    "terminal_sampled_bag_self_crossings_zero": true,
+    "run33_first_handle_retained": true,
+    "run33_joint_limits": true,
+    "run33_actuator_bounds": true,
+    "run33_sampled_surface_crossings_zero": true,
+    "run34_first_handle_retained": true,
+    "run34_joint_limits": true,
+    "run34_actuator_bounds": true,
+    "run34_sampled_surface_crossings_zero": true
+  },
+  "final_second_handle_dynamic_evidence": {
+    "selected_material_vertex_indices": [
+      2067,
+      2068,
+      2069,
+      2070,
+      2071,
+      2072,
+      2073,
+      2074,
+      2075
+    ],
+    "patch_lift_during_lift_test_m": [
+      0.0007733777165412903,
+      0.0004133284091949463,
+      0.02530515193939209
+    ],
+    "final_patch_center_world_m": [
+      -0.12393130362033844,
+      0.12530358135700226,
+      0.861344039440155
+    ],
+    "final_jaw_aperture_m": 0.0023248400539159775,
+    "final_proxy_normal_resultants_per_jaw_N": [
+      3.998554229736328,
+      4.000396251678467
+    ],
+    "last_half_second_minimum_proxy_normal_resultants_N": [
+      3.9974727630615234,
+      3.9996888637542725
+    ],
+    "last_half_second_patch_center_net_displacement_m": 8.31165607451112e-07,
+    "last_half_second_patch_geometrically_held_all_samples": true,
+    "force_interpretation": "Coupled proxy spring resultants; not isolated pressure/contact-force measurements."
+  },
+  "material_identity_verified": false,
+  "unknown_original_parameters_recovered": false
+}

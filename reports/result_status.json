@@ -1,0 +1,347 @@
+{
+  "status": "completed_in_documented_simulation_model",
+  "full_task_verified": true,
+  "simulation_stopped": true,
+  "input_scope": "Only user-supplied four initial images and specified asset directory; no external historical memories or original simulation scripts.",
+  "backend": "Local Genesis GPU with CUDA IPC deformable contact",
+  "completed_stages": [
+    "接触夹住第一条提手",
+    "打开袋口",
+    "另一机械臂接触夹起玩具熊",
+    "将熊放入袋内并松爪",
+    "撤手后熊仍完整在袋内",
+    "接触夹住第二条提手并通过试提保持"
+  ],
+  "incomplete_stages": [],
+  "latest_attempt": "results/run34",
+  "latest_attempt_status": "verified_complete_in_model",
+  "controller_report_before_final_verification": {
+    "status": "controller_finished_pending_physics_verification",
+    "requested_stop_after": "full",
+    "resumed_from": "results/run33/checkpoints/final_state",
+    "full_task_verified": false,
+    "error": null,
+    "minimum_teddy_J_all_steps": 0.4910908341407776,
+    "final_stage": "final_hold",
+    "steps": 34342,
+    "simulation_seconds": 85.855,
+    "wall_seconds": 328.4168198440457,
+    "no_object_teleportation": true,
+    "no_fixed_object_particles": true,
+    "contact_only_grasps": true
+  },
+  "final_task_verdict": {
+    "status": "model_task_sequence_verified",
+    "full_task_verified": true,
+    "verification_scope": "All requested stages completed in the reconstructed physical simulation, supported by actual state records and sampled checks. This is not identification of the unknown original parameters or a continuous all-contact certificate.",
+    "completion_conditions": {
+      "checkpoint_boundaries_exact": true,
+      "all_step_teddy_J_full_coverage": true,
+      "all_step_teddy_J_positive": true,
+      "first_handle_retained_in_final_segment": true,
+      "second_handle_retention": true,
+      "second_handle_test_lift_at_least_15mm": true,
+      "second_handle_last_half_second_retained": true,
+      "teddy_all_surface_vertices_and_triangle_centers_inside": true,
+      "teddy_last_half_second_inside": true,
+      "terminal_joint_limits": true,
+      "terminal_actuator_bounds": true,
+      "terminal_table_clearance": true,
+      "terminal_interarm_contacts_zero": true,
+      "terminal_sampled_bear_bag_crossings_zero": true,
+      "terminal_sampled_bag_self_crossings_zero": true,
+      "run33_first_handle_retained": true,
+      "run33_joint_limits": true,
+      "run33_actuator_bounds": true,
+      "run33_sampled_surface_crossings_zero": true,
+      "run34_first_handle_retained": true,
+      "run34_joint_limits": true,
+      "run34_actuator_bounds": true,
+      "run34_sampled_surface_crossings_zero": true
+    },
+    "final_second_handle_dynamic_evidence": {
+      "selected_material_vertex_indices": [
+        2067,
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075
+      ],
+      "patch_lift_during_lift_test_m": [
+        0.0007733777165412903,
+        0.0004133284091949463,
+        0.02530515193939209
+      ],
+      "final_patch_center_world_m": [
+        -0.12393130362033844,
+        0.12530358135700226,
+        0.861344039440155
+      ],
+      "final_jaw_aperture_m": 0.0023248400539159775,
+      "final_proxy_normal_resultants_per_jaw_N": [
+        3.998554229736328,
+        4.000396251678467
+      ],
+      "last_half_second_minimum_proxy_normal_resultants_N": [
+        3.9974727630615234,
+        3.9996888637542725
+      ],
+      "last_half_second_patch_center_net_displacement_m": 8.31165607451112e-07,
+      "last_half_second_patch_geometrically_held_all_samples": true,
+      "force_interpretation": "Coupled proxy spring resultants; not isolated pressure/contact-force measurements."
+    },
+    "material_identity_verified": false,
+    "unknown_original_parameters_recovered": false
+  },
+  "latest_checkpoint": "results/run34/checkpoints/final_state",
+  "best_stable_checkpoint": "results/run34/checkpoints/final_state",
+  "best_valid_branch": "results/final_valid_branch_20261129",
+  "physical_parameters": "Documented uncalibrated hypotheses, not recovered measurements.",
+  "limitation": "",
+  "all_attempts_retained": true,
+  "simulation_cutoff_utc": "2026-11-29T21:36:38Z",
+  "requested_deadline_utc": "2026-11-29T21:41:38Z",
+  "environment_file": "environment_info.json",
+  "engine_source_archive": "genesis_engine_source.tar.gz",
+  "venv_retained_locally": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/.venv",
+  "archive_exclusions": [
+    ".venv (preserved locally)",
+    "__pycache__",
+    "*.pyc"
+  ],
+  "saved_at_utc": "2026-11-29T21:05:43.595510+00:00",
+  "audit_digest.json": {
+    "run": "run34",
+    "full_task_verified": false,
+    "new_segment_only": true,
+    "simulation_time_range_s": [
+      63.8525,
+      85.855
+    ],
+    "final_stage": "final_hold",
+    "first_handle": {
+      "status": "not_reached",
+      "evaluated_since_time": null,
+      "first_invalid_sample_time": null,
+      "first_three_consecutive_invalid_samples_time": null,
+      "final_patch_to_pad_center_m": 0.003798910121465179,
+      "final_enclosed_sample_count": 18,
+      "final_pad_gap_m": 0.0025682038603762497,
+      "final_normals_opposition_cosine": 0.9999338045506023,
+      "final_geometric_enclosure": true,
+      "per_phase": {
+        "resumed_withdraw_after_measured_drop": {
+          "max_patch_distance_m": 0.0037842287001501854,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.002572948327145666,
+          "geometric_valid_fraction": 1.0
+        },
+        "second_handle_outer_route_0": {
+          "max_patch_distance_m": 0.0037948208109094164,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.0025684940015401,
+          "geometric_valid_fraction": 1.0
+        },
+        "second_handle_joint_route_1": {
+          "max_patch_distance_m": 0.0038036028600151837,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.002569183877570646,
+          "geometric_valid_fraction": 1.0
+        },
+        "prepare_second_handle": {
+          "max_patch_distance_m": 0.003803422331211418,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.002569715939219561,
+          "geometric_valid_fraction": 1.0
+        },
+        "approach_second_handle": {
+          "max_patch_distance_m": 0.003802818623614879,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.0025696594959517096,
+          "geometric_valid_fraction": 1.0
+        },
+        "lower_to_second_handle": {
+          "max_patch_distance_m": 0.0038020644924052402,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.0025696727967750234,
+          "geometric_valid_fraction": 1.0
+        },
+        "pinch_second_handle": {
+          "max_patch_distance_m": 0.0038015623915245616,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.002569534436193721,
+          "geometric_valid_fraction": 1.0
+        },
+        "verify_second_handle": {
+          "max_patch_distance_m": 0.003800719564879707,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.002568015556279904,
+          "geometric_valid_fraction": 1.0
+        },
+        "final_hold": {
+          "max_patch_distance_m": 0.003800200464757698,
+          "min_enclosed_count": 18,
+          "min_pad_gap_m": 0.0025681092687513513,
+          "geometric_valid_fraction": 1.0
+        }
+      }
+    },
+    "first_handle_geometric_retention_all_segment_samples": true,
+    "second_handle": {
+      "status": "pass_sampled_geometric_retention",
+      "evaluated_since_time": 84.36,
+      "first_invalid_sample_time": null,
+      "first_three_consecutive_invalid_samples_time": null,
+      "final_patch_to_pad_center_m": 0.0008475785817067226,
+      "final_enclosed_sample_count": 17,
+      "final_pad_gap_m": 0.002542757297734825,
+      "final_normals_opposition_cosine": 0.9999956032784258,
+      "final_geometric_enclosure": true,
+      "per_phase": {
+        "resumed_withdraw_after_measured_drop": {
+          "max_patch_distance_m": 0.32065850951619373,
+          "min_enclosed_count": 0,
+          "min_pad_gap_m": 0.07899991890897945,
+          "geometric_valid_fraction": 0.0
+        },
+        "second_handle_outer_route_0": {
+          "max_patch_distance_m": 0.3873205464607939,
+          "min_enclosed_count": 0,
+          "min_pad_gap_m": 0.07899997241430455,
+          "geometric_valid_fraction": 0.0
+        },
+        "second_handle_joint_route_1": {
+          "max_patch_distance_m": 0.38634268148689105,
+          "min_enclosed_count": 0,
+          "min_pad_gap_m": 0.07899966418717358,
+          "geometric_valid_fraction": 0.0
+        },
+        "prepare_second_handle": {
+          "max_patch_distance_m": 0.11336820051877622,
+          "min_enclosed_count": 0,
+          "min_pad_gap_m": 0.07899983735538962,
+          "geometric_valid_fraction": 0.0
+        },
+        "approach_second_handle": {
+          "max_patch_distance_m": 0.1129044551822894,
+          "min_enclosed_count": 0,
+          "min_pad_gap_m": 0.07899988546795522,
+          "geometric_valid_fraction": 0.0
+        },
+        "lower_to_second_handle": {
+          "max_patch_distance_m": 0.04107511425982938,
+          "min_enclosed_count": 0,
+          "min_pad_gap_m": 0.07899993366918133,
+          "geometric_valid_fraction": 0.48
+        },
+        "pinch_second_handle": {
+          "max_patch_distance_m": 0.0015419623239063354,
+          "min_enclosed_count": 17,
+          "min_pad_gap_m": 0.002540112156588433,
+          "geometric_valid_fraction": 1.0
+        },
+        "verify_second_handle": {
+          "max_patch_distance_m": 0.0008472614283545143,
+          "min_enclosed_count": 17,
+          "min_pad_gap_m": 0.002542718720167068,
+          "geometric_valid_fraction": 1.0
+        },
+        "final_hold": {
+          "max_patch_distance_m": 0.0008475785817067226,
+          "min_enclosed_count": 17,
+          "min_pad_gap_m": 0.0025427484663923965,
+          "geometric_valid_fraction": 1.0
+        }
+      }
+    },
+    "second_handle_dynamic_evidence": {
+      "selected_material_vertex_indices": [
+        2067,
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075
+      ],
+      "patch_lift_during_lift_test_m": [
+        0.0007733777165412903,
+        0.0004133284091949463,
+        0.02530515193939209
+      ],
+      "final_patch_center_world_m": [
+        -0.12393130362033844,
+        0.12530358135700226,
+        0.861344039440155
+      ],
+      "final_jaw_aperture_m": 0.0023248400539159775,
+      "final_proxy_normal_resultants_per_jaw_N": [
+        3.998554229736328,
+        4.000396251678467
+      ],
+      "last_half_second_minimum_proxy_normal_resultants_N": [
+        3.9974727630615234,
+        3.9996888637542725
+      ],
+      "last_half_second_patch_center_net_displacement_m": 8.31165607451112e-07,
+      "last_half_second_patch_geometrically_held_all_samples": true,
+      "force_interpretation": "Coupled proxy spring resultants; not isolated pressure/contact-force measurements."
+    },
+    "all_step_J": {
+      "minimum": 0.8760021924972534,
+      "nonpositive_samples": 0,
+      "steps": 8801,
+      "time_range_s": [
+        63.855000000000004,
+        85.855
+      ],
+      "all_intervals_2p5ms": true
+    },
+    "joint_limits_pass": true,
+    "actuator_efforts_in_declared_bounds": true,
+    "interarm_maximum_saved_contacts": 0,
+    "minimum_robot_collision_vertex_table_clearance_m": 0.00996750545346925,
+    "surface": {
+      "initial_projected_mouth_area_m2": 0.02799090303508428,
+      "maximum_projected_mouth_area_m2": 0.02940227686099353,
+      "maximum_inscribed_circle_diameter_lower_bound_m": 0.1256037963687889,
+      "maximum_cloth_edge_stretch": 1.0613279576048347,
+      "maximum_bag_table_penetration_m": 0.0,
+      "maximum_bear_table_penetration_m": 0.0,
+      "sampled_bear_bag_strict_crossing_pairs": 0,
+      "sampled_bag_self_crossing_pairs": 0,
+      "inward_mouth_vertex_crossing_candidates": 0,
+      "final_bear_surface_contained": true,
+      "final_containment": {
+        "frame": 551,
+        "time_s": 85.855,
+        "valid": true,
+        "all_original_surface_vertices_checked": true,
+        "all_bear_triangle_centroids_checked": true,
+        "points_checked": 2862,
+        "inside_fraction": 1.0,
+        "outside_points": 0,
+        "minimum_abs_winding": 0.9999999999999997,
+        "maximum_abs_winding": 1.0000000000000007,
+        "reason": null
+      },
+      "sampled_collision_frames": 36,
+      "unexamined_collision_frames": 516,
+      "final_containment_sampled_interval_s": 0.5349999999999966,
+      "contained_for_last_half_second_at_sampled_frames": true
+    },
+    "limitations": [
+      "New segment audited once; prefix audits reused.",
+      "Containment checks all original surface vertices and all surface triangle centers at endpoint.",
+      "Surface collision and rigid geometry checks are sampled, not a continuous certificate.",
+      "Material parameters remain uncalibrated modeling assumptions."
+    ]
+  },
+  "delivery_directory": "/home/chloe/Downloads/Genesis_布袋仿真_20261129"
+}

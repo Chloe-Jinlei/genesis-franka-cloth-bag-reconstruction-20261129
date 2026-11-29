@@ -1,0 +1,9 @@
+{
+  "status": "verified",
+  "archived_payload_files": 15566,
+  "payload_total_bytes": 1437530332,
+  "archive_bytes": 1223462403,
+  "archive_sha256": "04b8a5903c4b818edc4a9af43ec2ab0e1ad0d71b767e7f6d28cacc4a3e51fdc4",
+  "all_payload_hashes_match": true,
+  "verified_at_utc": "2026-11-29T21:06:10.004131+00:00"
+}

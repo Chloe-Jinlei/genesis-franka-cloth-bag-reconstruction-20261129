@@ -1,0 +1,10 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU, 595.99.02, 8151 MiB",
+  "torch": "2.11.0+cu128",
+  "torch_cuda": "12.8",
+  "pyuipc": "0.0.30",
+  "working_environment": "/home/chloe/.codex/.chatgpt-projects/g-p-6aa7fe6a24ac819183441af90be8f1e2/independent_bag_20261128/.venv",
+  "cpu_dynamics_substitution": false
+}
